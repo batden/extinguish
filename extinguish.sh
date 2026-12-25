@@ -207,6 +207,7 @@ del_list() {
   sudo rm -rf exactness*
   sudo rm -rf express*
   sudo rm -rf rage*
+  sudo rm -rf terminfo*
   sudo rm -rf terminology*
   sudo rm -rf wayland-sessions*
 
